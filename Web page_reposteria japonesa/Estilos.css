@@ -1,0 +1,11 @@
+body[font-family: calibri;]
+
+.contenedor[
+     width: 1000px
+     margin: 0 auto
+     ]
+
+#cabecera[
+    width: 1000px;
+    height: 150px;
+    background-color: #FF8C75;]
